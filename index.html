@@ -539,14 +539,14 @@
 
     .portrait-wrap {
       order: 2;
-      position: center;
+      position: relative;
       max-width: 505px;
       margin-left: auto;
       isolation: isolate;
     }
 
     .portrait-aura {
-      position: center;
+      position: relative;
       width: 106%;
       aspect-ratio: 1;
       left: 50%;
@@ -612,6 +612,7 @@
     .portrait-wrap:hover .portrait-inner img { transform: scale(1.065); }
 
     .portrait-caption {
+      position: center;
       margin-top: 18px;
       padding: 0 7px;
       display: flex;
